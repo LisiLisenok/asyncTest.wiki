@@ -1,6 +1,7 @@
 #### 0.4.0
 
 * introducing matchers which can be used to simplify complex test verification
+* user test message format
 
 
 #### 0.3.0
