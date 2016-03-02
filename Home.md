@@ -1,5 +1,0 @@
-project structure
-
-documentation
-
-roadmap
