@@ -1,6 +1,6 @@
 ### 0.5.0
 
-* all `assert` methods must return `Boolean` indicating if test succeeded or failed
+* all `assertXXX` and `assumeThat` methods must take a one more `Boolean` argument which indicates should execution be interrupted or not if test failed
 * intercepting overall test run start / finish events
 * sorting test executions (functions) according to a given rule
 
