@@ -1,5 +1,6 @@
 ### 0.5.0
 
+* all `assert` methods must return `Boolean` indicating if test succeeded or failed
 * intercepting overall test run start / finish events
 * sorting test executions (functions) according to a given rule
 
