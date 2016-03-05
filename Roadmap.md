@@ -1,9 +1,14 @@
-#### 0.4.0
+### 0.5.0
 
-* introducing matchers which can be used to simplify complex test verification
+* intercepting overall test run start / finish events
+* sorting test executions (functions) according to a given rule
+
+### 0.4.0
+
+* introducing matchers which can be used to simplify complex test conditions into a one flexible expression
 
 
-#### 0.3.0
+### 0.3.0
 
 * concurrent or sequential test execution
 * parameterized testing with any annotation satisfied `ArgumentListProvider`
@@ -12,13 +17,13 @@
 * reporting using `Chart`s
 
 
-#### 0.2.0
+### 0.2.0
 
 * common initialization for a set of test functions
 * storing some initialized data on context and retrieving them late from test context
 * parameterized testing with `parameters` annotation
 
-#### 0.1.0
+### 0.1.0
 
 * asynchronous code testing using context the test code has to fill with failures
 * multi-reporting, i.e. several errors can be reported for a one particular test execution
