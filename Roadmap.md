@@ -1,5 +1,6 @@
 ### 0.5.0
 
+* supporting `ceylon.test::testSuite` annotation to run test suites
 * all `assertXXX` and `assumeThat` methods must take a one more `Boolean` argument which indicates should execution be interrupted or not if test failed
 * disposing initialized values as soon as all related tests are completed (in 0.4.0 all inits are disposed when all tests are completed)
 * intercepting overall test run start / finish events
