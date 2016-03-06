@@ -1,9 +1,19 @@
 ### 0.5.0
 
-* all `assertXXX` and `assumeThat` methods must take a one more `Boolean` argument which indicates should execution be interrupted or not if test failed
-* disposing initialized values as soon as all related tests are completed (in 0.4.0 all inits are disposed when all tests are completed)
-* intercepting overall test run start / finish events
-* sorting test executions (functions) according to a given rule
+* All `assertXXX` and `assumeThat` methods must take a one more `Boolean` argument which indicates should execution
+  be interrupted or not if test failed.
+* Disposing initialized values as soon as all related tests are completed (in 0.4.0 all inits are disposed when all
+  tests are completed).
+* Intercepting overall test run start / finish events.
+* Organizing test functions into groups:
+  * Each group is one of `package` level or `class` level. Top level functions are added to `package` level
+    while members are added to `class` level.
+  * If group is `class`, corresponding object must be instantiated just a once for overall test run.
+  * If object of `class` group supports initialization - perform it.
+  * Provide a way to sort groups. Execute groups sequentially according to sort order.
+  * Functions in particular group may be executed sequentially or concurrently depending on some flag.
+  * Listen group test finish event. Provide test results with the event.
+
 
 ### 0.4.0
 
