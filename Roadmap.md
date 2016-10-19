@@ -1,6 +1,7 @@
 ### 0.5.3  
-* Introducing test initialization like with `TestSuite` but using functions w/o satisfiying `interface`.  
-* Fill `InitContext` with some value which may be passed to test function.  
+* Disposing after test with TestSuite.dispose must have possibility to report failure if occurred.  
+* Test class may to be generic and may be instantiated with different generic parameters like type-parametrized testing.  
+
 
 ### 0.5.0
 
