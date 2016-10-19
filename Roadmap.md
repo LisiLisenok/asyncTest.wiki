@@ -1,4 +1,4 @@
-### 0.5.2  
+### 0.5.3  
 * Introducing test initialization like with `TestSuite` but using functions w/o satisfiying `interface`.  
 * Fill `InitContext` with some value which may be passed to test function.  
 
