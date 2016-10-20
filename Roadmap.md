@@ -1,6 +1,7 @@
-### 0.5.3  
+### 0.6.0  
 * Disposing after test with TestSuite.dispose must have possibility to report failure if occurred.  
-* Test function may to be generic and may be instantiated with different generic parameters like type-parametrized testing.  
+* Test function may to be generic and may be instantiated with different generic parameters like type-parametrized testing. 
+* Test scenarios 
 
 
 ### 0.5.0
