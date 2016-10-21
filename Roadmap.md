@@ -1,7 +1,12 @@
+
+### 0.7.0
+* Introducing test scenario or strategy or flow.
+
+
 ### 0.6.0  
 * Disposing after test with TestSuite.dispose must have possibility to report failure if occurred.  
 * Test function may to be generic and may be instantiated with different generic parameters like type-parametrized testing. 
-* Test scenarios 
+* Deprcate test groups and test maintainer due to complexity, requirements to store data somewhere and small impact on testing procedure.
 
 
 ### 0.5.0
