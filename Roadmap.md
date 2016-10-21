@@ -1,8 +1,9 @@
 
 ### 0.6.0  
-* Disposing after test with TestSuite.dispose must have possibility to report failure if occurred.  
+* Deprecate TestSuite class and perform initialization and disposing with annotations both for classes and functions.  
 * Type-parametrized testing: test function may be generic and may be instantiated with different generic parameters. 
 * Deprecate test groups and test maintainer due to complexity, requirements to store data somewhere and small impact on testing procedure.
+* Introduce async annotation duplicating testExecutor(`class AsyncTestExecutor`).
 
 
 ### 0.5.0
