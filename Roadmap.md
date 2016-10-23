@@ -5,6 +5,7 @@
 * Type-parameterized testing: test function may be generic and may be instantiated with different generic parameters. 
 * Deprecate test groups and test maintainer due to complexity, requirements to store data somewhere and small impact on testing procedure.
 * Introduce async annotation duplicating testExecutor(`class AsyncTestExecutor`).
+* Introduce factory annotation to instantiate some classes using factories.
 
 
 ### 0.5.0
