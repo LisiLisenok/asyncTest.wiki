@@ -7,6 +7,7 @@
 * Introduce async annotation duplicating testExecutor(`class AsyncTestExecutor`).  
 * Introduce factory annotation to instantiate some classes using factories.  
 * Test info for the group (top-level functions or methods).
+* TimeOut annotation.
 
 
 ### 0.5.0
