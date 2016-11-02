@@ -6,9 +6,7 @@
 * Deprecate test groups and test maintainer due to complexity, requirements to store data somewhere and small impact on testing procedure.
 * Introduce async annotation duplicating testExecutor(`class AsyncTestExecutor`).  
 * Introduce factory annotation to instantiate some classes using factories.  
-* Test info for the group (top-level functions or methods).
 * TimeOut annotation.  
-* Test scenarios - like BDD
 
 
 ### 0.5.0
