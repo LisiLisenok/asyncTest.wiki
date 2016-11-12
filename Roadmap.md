@@ -1,7 +1,7 @@
 
 ### 0.6.0  
 * Deprecate TestSuite class and perform initialization and disposing with annotations.  
-* Introduce test rules which are another way to perform initialization / disposing and are values top-level or class-level.
+* Introduce test rules which are another way to perform initialization / disposing and are either top- or class- level values.
 * Type-parameterized testing: test function may be generic and may be instantiated with different generic parameters. 
 * Deprecate test groups and test maintainer due to complexity, requirements to store data somewhere and small impact on testing procedure.
 * Introduce async annotation duplicating testExecutor(`class AsyncTestExecutor`).  
